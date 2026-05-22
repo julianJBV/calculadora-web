@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora Web Avanzada</title>
+    <link rel="stylesheet" href="styles.css">
+     <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- DATOS DEL GRUPO (Requisito de entrega) -->
+    <header>
+        <h1>Feria de Ciencias - julian beltran</h1>
+        <p><strong>Integrantes:</strong> julian beltran</p>
+    </header>
+
+    <!-- CALCULADORA -->
+    <main class="calculator-container">
+        <input type="text" id="pantalla" readonly placeholder="0">
+        
+        <div class="botones">
+            <button onclick="limpiar()">C</button>
+            <button onclick="agregar('(')">(</button>
+            <button onclick="agregar(')')">)</button>
+            <button onclick="agregar('/')">/</button>
+
+            <button onclick="agregar('7')">7</button>
+            <button onclick="agregar('8')">8</button>
+            <button onclick="agregar('9')">9</button>
+            <button onclick="agregar('*')">*</button>
+
+            <button onclick="agregar('4')">4</button>
+            <button onclick="agregar('5')">5</button>
+            <button onclick="agregar('6')">6</button>
+            <button onclick="agregar('-')">-</button>
+
+            <button onclick="agregar('1')">1</button>
+            <button onclick="agregar('2')">2</button>
+            <button onclick="agregar('3')">3</button>
+            <button onclick="agregar('+')">+</button>
+
+            <button onclick="agregar('0')">0</button>
+            <button onclick="agregar('.')">.</button>
+            <button onclick="calcular()" class="btn-igual">=</button>
+        </div>
+    </main>
+
+    <!-- INSTRUCCIONES DE USO (Requisito de entrega) -->
+    <section class="instrucciones">
+        <h3>Instrucciones de Uso:</h3>
+        <ul>
+            <li>Haz clic en los números y operadores para armar tu operación aritmética.</li>
+            <li>Puedes usar los paréntesis `(` y `)` para agrupar operaciones (soporta hasta 3 niveles).</li>
+            <li>Presiona el botón **`=`** para ver el resultado en pantalla.</li>
+            <li>Presiona **`C`** para borrar la pantalla y empezar de nuevo.</li>
+        </ul>
+    </section>
+
+</body>
+</html>
